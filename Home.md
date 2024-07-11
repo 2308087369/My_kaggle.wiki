@@ -1,0 +1,2 @@
+本人搭建的记录kaggle notebook中的py代码。
+主要用途包括：kaggle竞赛的数学建模记录、数据处理记录
